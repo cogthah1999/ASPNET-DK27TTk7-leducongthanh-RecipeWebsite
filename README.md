@@ -108,14 +108,14 @@ qua bảng `RecipeIngredients`.
 Mở terminal tại thư mục muốn lưu project và chạy:
 
 ``` bash
-git clone https://github.com/cogthah1999/ASPNET-DK27Tk7-leducongthanh-RecipeWebsite.git
+git clone https://github.com/cogthah1999/ASPNET-DK27TTk7-leducongthanh-RecipeWebsite.git
 ```
 
 Sau đó mở thư mục repository vừa clone. Mã nguồn ASP.NET nằm trong thư
 mục `scr/`.
 
 ``` bash
-cd ASPNET-DK27Tk7-leducongthanh-RecipeWebsite/scr
+cd ASPNET-DK27TTk7-leducongthanh-RecipeWebsite/scr
 ```
 
 > Nếu tên repository trên GitHub của bạn khác với đường dẫn trên, hãy
